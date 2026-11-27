@@ -160,6 +160,7 @@ Alt switches to QWERTY for the duration of the press.
 | Action | Result |
 |--------|--------|
 | Left click | Open the popup with the on/off switch |
+| Right click | Start both units if off, stop both if on |
 | Switch | Stop both units if both are active, otherwise start both |
 | Layout | Pick `DVP` (Programmer Dvorak) or `Dvorak` (plain); repoints `active.kbd` and restarts kanata |
 | Hover | Tooltip shows `Kanata on` / `Kanata off` / `Kanata partial` / `Kanata: switching…` |

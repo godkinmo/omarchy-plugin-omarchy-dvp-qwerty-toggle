@@ -266,8 +266,8 @@ Panel {
     opacity: root.bothActive ? 1 : 0.5
     tooltipText: root.stateText
     onPressed: function(buttonCode) {
-      if (buttonCode === Qt.RightButton) return
-      root.toggle()
+      if (buttonCode === Qt.RightButton) root.toggleServices()
+      else root.toggle()
     }
   }
 
